@@ -149,6 +149,7 @@ preFlight(){
 
 updateConfig(){
 	cat <<- EOF >> "${WG_DIR}/ace.conf"
+	
 		#Added by wg-adduser.sh on $(date)
 		#${alias}
 		[Peer]
